@@ -1,0 +1,4 @@
+Pikafish 2026-09-06
+https://github.com/official-pikafish/Pikafish/releases/tag/Pikafish-2026-09-06
+本安装包内提供原版引擎源码 Pikafish-source.zip 和编译脚本 build-engine.ps1。使用 Android NDK 25.1.8937393，在项目根目录将源码解压至 .local/src 并使用 PowerShell 运行脚本即可构建两个架构的引擎。
+引擎许可见 Copying.txt，作者见 AUTHORS。神经网络权重由官方发布包提供，许可见 NNUE-License.md，未经许可请勿商用。

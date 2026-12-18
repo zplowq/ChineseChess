@@ -1,0 +1,11 @@
+/.local/
+/.codex-attachments/
+/音效试听/
+/local.properties
+.gradle/
+.kotlin/
+.idea/
+**/build/
+*.iml
+*.jks
+*.keystore
